@@ -39,7 +39,7 @@ Not only is this a painfully inefficient process, but it also leaves another imp
 
 Now, this might be sufficient depending on what you're trying to do with the data, but what if you need to get more specific? Enter Mapi-RopBreakdownByUser.ps1!
 
-The script will run against all logs in the specified directory, extracting  the ActAsUserEmail field along with individual RopIds in each line, converting them to their Rop names. Syntax to run is .\Mapi-RopBreakdownByUser.ps1 "_<Folder path>_" :
+The script will run against all logs in the specified directory, extracting  the ActAsUserEmail field along with individual RopIds in each line, converting them to their Rop names. Syntax to run is .\Mapi-RopBreakdownByUser.ps1 "_Logpath_" :
 
 ![script example](img/runScript.png)
 
