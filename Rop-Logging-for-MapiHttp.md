@@ -33,4 +33,19 @@ If you like math and extra steps in troubleshooting, the answer is that you take
 
 Not only is this a painfully inefficient process, but it also leaves another important issue unaddressed. Since multiple RopIds are written in each request logged, it's really difficult to parse this data in ways we find most useful, such as number of each rop per log, or per user. Instead, you can only get as far as parsing for groups of RopIds, which looks something like this in LPS:
 
+![LPS raw data](img/LPS-raw-log.png)
+
+***
+
+Now, this might be sufficient depending on what you're trying to do with the data, but what if you need to get more specific? Enter Mapi-RopBreakdownByUser.ps1!
+
+The script will run against all logs in the specified directory, extracting  the ActAsUserEmail field along with individual RopIds in each line, converting them to their Rop names. Syntax to run is .\Mapi-RopBreakdownByUser.ps1 "_<Folder path>_" :
+
+![script example](img/runScript.png)
+
+For each log processed, the script will output a CSV file with the converted data.
+
+So, the RopIds written in the MapiHttp log now look like this:
+
+
 
