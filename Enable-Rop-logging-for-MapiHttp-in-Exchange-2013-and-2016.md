@@ -1,6 +1,6 @@
 ROP logging is not enabled for MapiHttp by default, mostly because it increases log size significantly and isn't needed to troubleshoot most issues. However, there are times when being able to log individual Rops being sent from the client and those returned from the server is very useful, and even necessary.
 
-Although the steps to enable Rop logging for MapiHttp are very similar to [enabling ROP logging for RPC Client Access](https://blogs.technet.microsoft.com/mahuynh/2014/09/22/enable-rop-logging-in-exchange-2010-and-2013/), they're not identical. Therefor, it's worth detailing the steps specific to MapiHttp to avoid confusion:
+Although the steps to enable Rop logging for MapiHttp are very similar to [enabling ROP logging for RPC Client Access](https://blogs.technet.microsoft.com/mahuynh/2014/09/22/enable-rop-logging-in-exchange-2010-and-2013/), they're not identical. Therefore, it's worth detailing the steps specific to MapiHttp to avoid confusion:
 
 ***
 
