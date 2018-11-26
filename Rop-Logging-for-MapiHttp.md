@@ -25,7 +25,7 @@ After saving the change, individual Rops will then be included under the 'RopIds
 
 For those that have used Rop logging with RPC Client Access logs before, you'll recall that Rops are logged using the Rop names, making it easy to decipher. With MapiHttp, RopIds are logged rather than the name, so you end up with something that looks like this (highlighting the ROPs in from client, indicated by the '>' character):
 
-![Raw MapiHttp log](/img/raw_mapihttpLog_rops.png)
+![Raw MapiHttp log](img/raw_mapihttpLog_rops.png)
 
 So, now the obvious question… _how the heck do I make use of that?_
 
