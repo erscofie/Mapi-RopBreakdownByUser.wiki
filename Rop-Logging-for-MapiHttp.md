@@ -31,6 +31,6 @@ For those that have used Rop logging with RPC Client Access logs before, you'll 
 
 So, now the obvious question… how the heck do I make use of that?
 
-If you like math and extra steps in troubleshooting, the answer is that you take the documented <a href="https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx" target="\_blank" rel="nofollow">table of RopIds</a>, which lists each RopId in hex, convert the above decimal values to hex, then find the related Rop Name. Repeat for every RopId in the log.
+If you like math and extra steps in troubleshooting, the answer is that you take the documented [Table of RopIds](https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx){:target="_blank"}, which lists each RopId in hex, convert the above decimal values to hex, then find the related Rop Name. Repeat for every RopId in the log.
 
 Not only is this a painully inefficient process, but it leaves another important issue unaddressed. Since multiple RopIds are written in each request logged, it's really difficult to parse this data in ways we find most useful, such as number of each rop per log, or per user. Instead, you can only get as far as parsing for groups of RopIds, which looks something like this in LPS:
