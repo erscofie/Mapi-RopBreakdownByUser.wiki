@@ -1,0 +1,1 @@
+![Raw MapiHttp log](img/rawLogResized.png)
