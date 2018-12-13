@@ -6,7 +6,10 @@ For those that have used Rop logging with RPC Client Access logs before, you'll 
 
 Now for the obvious question… How the heck do I make use of that?
 
-If you like math and have lots of free time, you can reference the documented [Table of RopIds](https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx)
+If you like math and have lots of free time, you can reference the documented [Table of RopIds](https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx), which lists each Rop ID by it's hex value. Since the MapiHttp logs write decimal values to the RopIds field, you have to convert hex values to decimal, then reference the table for each decimal RopId in the log to determine what the associate Rop name is.
+For example, the first RopId in the log above is '>[5]'
+
+
 
 ***
 
