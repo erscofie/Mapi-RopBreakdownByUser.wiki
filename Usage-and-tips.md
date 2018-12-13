@@ -30,3 +30,10 @@ Enter Mapi-RopBreakdownByUser.ps1!
 The script extracts *individual* RopIds for all MapiHttp\Mailbox logs in the specified directory, converts each RopId to the associated Rop name, then writes the Rop name along with user and client info for each rop to CSV.
 
 ![Example output](img/runScript.png)
+
+***
+
+The CSV data alone is useful and easier to read, but it also allows us to parse with individual Rops by user and client, rather than groups of Rops sent together in the request. 
+Remember our ugly LPS output from running against the raw logs? If we add the CSV logs into LPS and run the same query, our results are both easier to read and much more useful:
+
+![Raw LPS parsed CSV](img/LPS-csv-data.png)
