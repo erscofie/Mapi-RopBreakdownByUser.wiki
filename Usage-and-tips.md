@@ -2,6 +2,8 @@ For those that have used Rop logging with RPC Client Access logs before, you'll 
 
 ![Raw MapiHttp log](img/rawLogResized.png)
 
+***
+
 Now for the obvious question… How the heck do I make use of that?
 
 If you like math and have lots of free time, you can reference the documented [Table of RopIds](https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx)
