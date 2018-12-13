@@ -6,4 +6,6 @@ Now for the obvious question… How the heck do I make use of that?
 
 If you like math and have lots of free time, you can reference the documented [Table of RopIds](https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx)
 
+***
+
 ![Raw LPS parsed raw log](img/LPS-raw-log.png)
