@@ -12,10 +12,11 @@ For example, the first RopId in the log above is '>[5]'.
 >5 decimal = 0x05 Hexidecimal
 Checking the [Table of RopIds](https://msdn.microsoft.com/en-us/library/ee201399(v=exchg.80).aspx), 0x05 = RopGetContentsTable
 
-There, we've now converted **one RopId** to get the Rop name. Only 3 more to go until we know the full ROP input buffer for **one request**
-
-
+There, we've now converted **one RopId** to get the Rop name. Only 3 more to go until we know the full ROP input buffer for **one request**. Isn't this fun?
 
 ***
+
+Not only is this a painully inefficient process, but it leaves another important issue unaddressed. Since multiple RopIds are written in each request logged, it's really difficult to parse this data in ways we find most useful, such as number of each rop per log, or per user. Instead, you can only get as far as parsing for groups of RopIds, which looks something like this in LPS:
+
 
 ![Raw LPS parsed raw log](img/LPS-raw-log.png)
