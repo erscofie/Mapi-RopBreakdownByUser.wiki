@@ -28,3 +28,5 @@ This might be sufficient depending on what you're trying to do with the data, bu
 Enter Mapi-RopBreakdownByUser.ps1!
 
 The script extracts *individual* RopIds for all MapiHttp\Mailbox logs in the specified directory, converts each RopId to the associated Rop name, then writes the Rop name along with user and client info for each rop to CSV.
+
+![Example output](img/runScript.png)
