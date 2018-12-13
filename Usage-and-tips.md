@@ -37,3 +37,7 @@ The CSV data alone is useful and easier to read, but it also allows us to parse 
 Remember our ugly LPS output from running against the raw logs? If we add the CSV logs into LPS and run the same query, our results are both easier to read and much more useful:
 
 ![Raw LPS parsed CSV](img/LPS-csv-data.png)
+
+
+You can also import the CSV data into powershell if you prefer to parse that way:
+![PS csv parse](img/CsvPowershellData.png)
