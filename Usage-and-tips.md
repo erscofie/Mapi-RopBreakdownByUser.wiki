@@ -40,4 +40,9 @@ Remember our ugly LPS output from running against the raw logs? If we add the CS
 
 
 You can also import the CSV data into powershell if you prefer to parse that way:
+
 ![PS csv parse](img/CsvPowershellData.png)
+
+***
+
+### Happy parsing!
