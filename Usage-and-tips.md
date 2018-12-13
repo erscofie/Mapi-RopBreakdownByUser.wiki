@@ -20,3 +20,9 @@ Not only is this a painully inefficient process, but it leaves another important
 
 
 ![Raw LPS parsed raw log](img/LPS-raw-log.png)
+
+This might be sufficient depending on what you're trying to do with the data, but what if you need to parse a large number of logs or get more granular? 
+
+Enter Mapi-RopBreakdownByUser.ps1!
+
+
