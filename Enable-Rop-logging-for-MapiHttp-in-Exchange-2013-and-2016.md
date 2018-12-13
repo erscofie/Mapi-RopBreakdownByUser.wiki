@@ -4,9 +4,9 @@ Although the steps to enable Rop logging for MapiHttp are very similar to [enabl
 
 ***
 
-To enable ROP logging, you need to edit the web.config file located in the %exchangeinstallpath%ClientAccess\mapi\emsmdb directory.
+To enable ROP logging, you need to edit the web.config file located in the `%exchangeinstallpath%ClientAccess\mapi\emsmdb` directory.
 
 Open web.config in notepad. Find the **LoggingTag** key and add the 'Rops' tag, as shown here:
 <p><img src="img/web.config_enable.png" /></p>
 
-After saving the change, individual Rops will then be included under the 'RopIds' field in MapiHttp mailbox logs, located in the %exchangeinstallpath%Logging\MapiHttp\Mailbox directory.
+After saving the change, individual Rops will then be included under the 'RopIds' field in MapiHttp mailbox logs, located in the following path: `%exchangeinstallpath%Logging\MapiHttp\Mailbox`
